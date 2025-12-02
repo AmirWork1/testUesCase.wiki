@@ -1,4 +1,3 @@
-
 ```mermaid
 usecaseDiagram
     actor "עובד סוציאלי" as SW
